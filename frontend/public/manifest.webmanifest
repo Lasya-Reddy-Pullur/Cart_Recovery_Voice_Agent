@@ -1,0 +1,8 @@
+{
+  "name": "Cart Recovery Insurance Voice AI",
+  "short_name": "Cart Recovery AI",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1068EB",
+  "background_color": "#ffffff"
+}
